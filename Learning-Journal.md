@@ -102,6 +102,12 @@ Global css -> extern ingeladen -> styling voor hele pagina -> root etc (static m
 
 #### Wat is Svelte en Sveltekit?
 
+Svelte -> compiler die bestanden gegenereerd;
+Sveltekit -> library geschreven in Svelte (web framework voor het ontwikkelen van websites);
+
+
+#### Hoe zet je een project met een framework op?
+
 ## Retrospect
 
 ### Hoe combineer je een CMS met framework?
