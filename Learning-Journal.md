@@ -102,11 +102,18 @@ Global css -> extern ingeladen -> styling voor hele pagina -> root etc (static m
 
 #### Wat is Svelte en Sveltekit?
 
-Svelte -> compiler die bestanden gegenereerd;
-Sveltekit -> library geschreven in Svelte (web framework voor het ontwikkelen van websites);
+- Svelte -> compiler die bestanden gegenereerd;
+- Sveltekit -> library geschreven in Svelte (web framework voor het ontwikkelen van websites);
 
+SvelteKit helps you build web apps while following modern best practices and providing solutions to common development challenges. It offers everything from basic functionalities. 
 
 #### Hoe zet je een project met een framework op?
+
+Ik heb geoefend met het opzetten van een framework in een project op een eigen repo. Ik heb gebruik gemaakt van deze [bron.](https://docs.directus.io/blog/getting-started-directus-sveltekit.html) Hierbij heb ik de stappen gebruikt die op de website staan. Het resultaat heb ik [gecommit](https://github.com/lisavanmansom/tribeforlife-squadpage/commit/000f78aa3a8c8074999434d5fb4ba0986fa4ef5f) naar GitHub.
+
+#### Hoe verloopt het samenwerken?
+
+Op maandag hadden we afgesproken om een allemaal een concept te maken, op woensdag hebben we hieruit het beste concept gekozen. [Mijn concept](https://github.com/lisavanmansom/tribeforlife-squadpage/issues/1) was niet gekozen omdat het een beetje niet passend was voor de squadpage was de mening van mijn teamgenoten. Om die reden hebben we gekozen voor Misah, wat een clean design is. Verder hebben we codeconventies vastgesteld (comments achterlaten, dry code, overzichtelijke code). Als laatste hadden we afgesproken om voor vrijdag allemaal een eigen versie te coderen van Misah's design op een branch en vanuit daar kiezen we de beste versie. Daarna gaan we verder op componenten coderen op eigen branches.
 
 ## Retrospect
 
