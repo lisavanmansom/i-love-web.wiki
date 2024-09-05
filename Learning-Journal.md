@@ -1,0 +1,119 @@
+# Sprint 13
+
+## Leervragen
+
+* Hoe combineer je een CMS met framework?
+* Hoe zet je een project met een framework op?
+* Hoe ga ik stijlelementen dynamische inzetten in combinatie van een framework?
+* Hoe haal je data uit een Headless CMS door middel van een framework te renderen in een website?
+* Hoe maak ik gebruik van Svelte?
+* Hoe kan ik mijn bewijslast op de juiste manier opleveren?
+* Hoe kan ik mijn sterke en zwakke punten gebruiken om andere te helpen en inzicht krijgen daarin?
+
+## Dinsdag 3/sep
+
+### Framework
+
+Een framework is een set tools, library, en richtlijnen die helpen bij het bouwen van structuren van softwaretoepassingen. Daarnaast zorgt het voor een basisstructuur.
+
+### Getting started
+**What is SvelteKit?**
+
+SvelteKit helps you build web apps while following modern best practices and providing solutions to common development challenges. It offers everything from basic functionalities 
+
+The outcome of this approach is not only smaller application bundles and better performance, but also a developer experience that is more approachable for people that have limited experience of the modern tooling ecosystem.
+
+Svelte sticks closely to the classic web development model of HTML, CSS, and JS, just adding a few extensions to HTML and JavaScript. It arguably has fewer concepts and tools to learn than some of the other framework options.
+
+**Creating a project**
+
+[Bron](https://kit.svelte.dev/docs/creating-a-project)
+
+`npm create svelte@latest my-app`
+`cd my-app`
+`npm install`
+`npm run dev`
+
+2 basic concepts:
+
+1. Each page of your app is a [Svelte](https://svelte.dev/) component
+2. You create pages by adding files to the src/routes directory of your project. These will be server-rendered so that a user's first visit to your app is as fast as possible, then a client-side app takes over
+
+**Other sources**
+
+- [Project structure](https://kit.svelte.dev/docs/project-structure)
+- [Web standards](https://kit.svelte.dev/docs/web-standards)
+
+### Svelte interactieve tutorial
+
+1.
+
+<img width="600" alt="Scherm­afbeelding 2024-09-03 om 14 07 18" src="https://github.com/user-attachments/assets/014174aa-7514-4ba5-820c-90530588a7cf">
+
+2.
+
+<img width="600" alt="Scherm­afbeelding 2024-09-03 om 14 13 21" src="https://github.com/user-attachments/assets/0584d049-6fb3-482f-a751-4c2e294c9347">
+
+### SvelteKit tutorial
+
+Daarna heb ik de SvelteKit tutorial gevolgd.
+
+## Woensdag 4/sep
+
+### Aantekeningen
+
+Recap node
+
+Node.js: Javascript runtime (server.js file);
+API-url: url naar database;
+Renderen: inladen date + bestanden in de view;
+
+Sveltekit
+
+- Svelte -> compiler die bestanden gegenereerd;
+- Sveltekit -> library geschreven in Svelte (web framework voor het ontwikkelen van websites);
+- Lightweight;
+- Scoped styling;
+- Reactive state (automatisch omgaan met data updates);
+- Component framework;
+- CSR;
+- Compiler;
+- Folder based routing;
+- Get and Post request ‘onder water’ afgehandeld;
+- Elke route heeft 0.a een server en component (view) bestand;
+- Data wordt geëxporteerd van het server bestand naar het Svelte component;
+- Code op gedeeld op client en op server;
+- Website werkt echter ook als er geen JS is;
+- Wij beginnen Server-side only.
+
+Metaframework (kit) -> SSR, SPA, MPA, SSG;
+
+Directus
+
+- Models ->structuur die data definieert;
+- Content-> plaatjes, img, etc;
+- Data  -> gegevens.
+
+Demo
+
+Global css -> extern ingeladen -> styling voor hele pagina -> root etc (static map)
+
+### Voortgangsvragen
+
+#### Wat is Svelte en Sveltekit?
+
+## Retrospect
+
+### Hoe combineer je een CMS met framework?
+
+### Hoe zet je een project met een framework op?
+
+### Hoe ga ik stijlelementen dynamische inzetten in combinatie van een framework?
+
+### Hoe haal je data uit een Headless CMS door middel van een framework te renderen in een website?
+
+### Hoe maak ik gebruik van Svelte?
+
+### Hoe kan ik mijn bewijslast op de juiste manier opleveren?
+
+### Hoe kan ik mijn sterke en zwakke punten gebruiken om andere te helpen en inzicht krijgen daarin?
