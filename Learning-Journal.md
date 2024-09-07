@@ -115,6 +115,18 @@ Ik heb geoefend met het opzetten van een framework in een project op een eigen r
 
 Op maandag hadden we afgesproken om een allemaal een concept te maken, op woensdag hebben we hieruit het beste concept gekozen. [Mijn concept](https://github.com/lisavanmansom/tribeforlife-squadpage/issues/1) was niet gekozen omdat het een beetje niet passend was voor de squadpage was de mening van mijn teamgenoten. Om die reden hebben we gekozen voor Misah, wat een clean design is. Verder hebben we codeconventies vastgesteld (comments achterlaten, dry code, overzichtelijke code). Als laatste hadden we afgesproken om voor vrijdag allemaal een eigen versie te coderen van Misah's design op een branch en vanuit daar kiezen we de beste versie. Daarna gaan we verder op componenten coderen op eigen branches.
 
+## Donderdag 4/sep
+
+Donderdag was ik verder gegaan met werken op mijn [branch](https://github.com/zoepje/your-tribe-for-life-squad-page/commits/squadpage-lisa/), ik heb hier fonts, root en een connection met directus gemaakt. Ik ben tijdens het process tegen een aantal error's aangelopen, grotendeels heb ik ze zelf opgelost, op vrijdag had ik nog een kleine error en daarbij had [Zoë](https://github.com/zoepje) geholpen.
+
+#### Hoe identificeer je error's in Svelte?
+
+In Svelte heb je ook een terminal, hier staat af en toe waar de error is, maar vaak linkt de error ook naar een gegenereerd bestand waar duidelijk niet de error zit. Ik heb tot nu toe mijn error's opgelost door stappen terug te nemen en kijken waar het fout is gegaan. In het begin was het duidelijk dat een aantal dingen miste, zoals npm install, maar naar mate verder, was het vooral stappen terug nemen en kijken wat er mis is gegaan. Op die manier kon ik grotendeels van de tijd de error identificeren en vanuit daar verder gaan bouwen.
+
+#### Wat is nuttig om te doen als je errors heb in je code?
+
+In ons geval hadden we afgesproken dat we een interactie allemaal gaan maken, tijdens mijn error nam ik een korte pauze van het oplossen en ging ik brainstormen voor ideeën wat ik komende week kan gaan coderen. Verder is het nuttig om je verder in Svelte in te lezen, wat ik ook had gedaan. Door andere activiteiten te doen had ik alsnog efficiënt mijn tijd gevuld.
+
 ## Retrospect
 
 ### Hoe combineer je een CMS met framework?
